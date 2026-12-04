@@ -71,6 +71,12 @@ ClIssue >> closedAt: closed [
 	closedAt := closed
 ]
 
+{ #category : 'as yet unclassified' }
+ClIssue >> closedYearMonth [
+	closedAt ifNil: [^0].
+	^(closedAt year *100) + closedAt month
+]
+
 { #category : 'accessing' }
 ClIssue >> comments [
 	^ comments
